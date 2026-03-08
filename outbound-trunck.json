@@ -1,0 +1,11 @@
+{
+  "trunk": {
+    "name": "Twilio outbound trunk",
+    "address": "paersona.pstn.twilio.com",
+    "numbers": [
+      "+19342227811"
+    ],
+    "authUsername": "oussna",
+    "authPassword": "Oussna2923**"
+  }
+}
